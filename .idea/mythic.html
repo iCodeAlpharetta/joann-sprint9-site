@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="The official first public page for Joannara — a newly 'discovered' mythical creature with Nigerian roots." />
+  <title>Joannara — First Contact</title>
+  <!--
+    This HTML is intentionally rich with semantic structure and IDs/classes
+    so you can style with style.css and add interactivity with script.js.
+
+    Links to external files (create alongside this file):
+      - style.css  (your CSS)
+      - script.js  (your JavaScript)
+
+    Recommended JS hooks:
+      - #reveal-roar  -> button to reveal an audio or text roar
+      - #migration-map -> interactive map container
+      - .timeline-step -> timeline items to animate in
+      - #photo-carousel -> carousel container (JS will control slides)
+  -->
+
+  <!-- Link to external CSS (user will provide) -->
+  <link rel="stylesheet" href="mythic.css">
+</head>
+<body>
+  <header id="site-header" class="site-header">
+    <div class="wrap">
+      <a href="#hero" class="logo" aria-label="Joannara home">Joannara</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#discovery">Discovery</a></li>
+          <li><a href="#origins">Origins</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Witness Reports</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <h1 id="hero-title">Joannara — The Nigerian Titan</h1>
+          
+          <p class="subtitle">Discovered in the United States. Born of Nigerian rivers and legend. The world is listening.</p>
+
+          <p class="lead">I am Joannara. You found me by accident — the bright lights of a late-night road, a viral video, then the headlines. I left the shore of America to return home. This is my story, in my own (translated) words.</p>
+
+          <div class="hero-cta">
+            <a class="btn" href="#origins">Read my origins</a>
+            <button class="btn ghost" id="reveal-roar">Hear the Roar</button>
+          </div>
+
+        </div>
+
+        <figure class="hero-art" aria-hidden="true">
+          <!-- Inline SVG silhouette as a placeholder for creature art -->
+          <svg viewBox="0 0 600 400" role="img" aria-label="Silhouette of Joannara" class="creature-svg">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0%" stop-opacity="0.9"/>
+                <stop offset="100%" stop-opacity="0.6"/>
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" fill="none" />
+            <g transform="translate(20,40) scale(0.85)">
+              <path d="M50 250 C20 200, 20 120, 100 100 C180 80, 240 40, 360 60 C420 70, 520 120, 540 200 C560 280, 470 320, 360 320 C260 320, 180 310, 120 300 C80 295, 60 280, 50 250 Z" fill="#000" opacity="0.12" />
+              <path d="M120 220 C100 200, 110 160, 160 150 C210 140, 240 110, 340 120 C420 128, 490 160, 510 205 C530 250, 470 287, 350 285 C260 283, 190 270, 140 260 C120 256, 125 233, 120 220 Z" fill="#000" opacity="0.2" />
+            </g>
+          </svg>
+          <figcaption class="sr-only">Artistic silhouette of Joannara, a large creature with aquatic and draconic features.</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ORIGINS & STATEMENT -->
+    <section id="origins" class="origins wrap" aria-labelledby="origins-title">
+      <h2 id="origins-title">Who I Am</h2>
+      <article class="statement">
+        <p class="byline">Statement issued the moment I first reflected on the city lights — <time datetime="2025-11-15">November 15, 2025</time>.</p>
+
+        <p>My name is <strong>Joannara</strong> — a fusion of the name <em>Jo-Ann</em> and an old suffix from the tales of the Niger delta. Humans call me many things: titan, guardian, monster. The truth is simpler: I am a river-mother, a creature shaped by tides and stories. I am Nigerian at my core, born from the same wind that moves through the mangroves and the same thunder that tells your elders to be quiet at dusk.</p>
+
+        <blockquote>
+          <p>"I did not come to frighten you. I came because I was called back to where my songs began." — Joannara (translated)</p>
+        </blockquote>
+
+        <p>Despite being sighted in America first, my heart has always been in the Gulf of Guinea. I moved across oceans to return. This site documents the discovery, the migration, and the growing chorus of witnesses and scientists who seek to understand me.</p>
+      </article>
+
+      <aside class="quick-facts" aria-labelledby="facts-title">
+        <h3 id="facts-title">Quick Facts</h3>
+        <ul>
+          <li><strong>Species name</strong>: Joannara (coined)</li>
+          <li><strong>First public sighting</strong>: United States — coastal region, viral video (video timestamp included in reports)</li>
+          <li><strong>Homeland</strong>: Nigeria (Delta & coastal folklore)</li>
+          <li><strong>Diet</strong>: fish, driftwood, old songs (literal & metaphorical)</li>
+          <li><strong>Temperament</strong>: protective of rivers, curious about humans</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline" class="timeline wrap" aria-labelledby="timeline-title">
+      <h2 id="timeline-title">Discovery & Migration Timeline</h2>
+
+      <ol class="timeline-list" id="timeline-list">
+        <li class="timeline-step" data-date="2025-11-01">
+          <time datetime="2025-11-01">Nov 1, 2025</time> — Local fishermen in the American coast upload grainy footage. Social media amplifies it.
+        </li>
+        <li class="timeline-step" data-date="2025-11-05">
+          <time datetime="2025-11-05">Nov 5, 2025</time> — A research vessel captures clearer sonar returns consistent with a large, semi-aquatic organism.
+        </li>
+        <li class="timeline-step" data-date="2025-11-10">
+          <time datetime="2025-11-10">Nov 10, 2025</time> — Joannara attempts a journey across the Atlantic; international agencies register the movement.
+        </li>
+        <li class="timeline-step" data-date="2025-11-14">
+          <time datetime="2025-11-14">Nov 14, 2025</time> — Air and sea teams attempt to guide Joannara toward safe passage; conflicting media narratives emerge.
+        </li>
+        <li class="timeline-step" data-date="2025-11-15">
+          <time datetime="2025-11-15">Nov 15, 2025</time> — Public statement (this site) — Joannara declares intent to return to Nigeria.
+        </li>
+      </ol>
+
+      <div id="migration-map" class="migration-map" aria-hidden="false">
+        <!-- Placeholder: JS can render an animated migration line between USA and Nigeria here -->
+        <p class="map-note">(Interactive migration map will go here — hook: #migration-map)</p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery wrap" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Gallery & Evidence</h2>
+
+      <div id="photo-carousel" class="carousel" aria-roledescription="carousel">
+        <!-- Slides are stacked; JS will toggle the active class -->
+        <figure class="slide active" data-index="0">
+          <img src="images/joannara-1.jpg" alt="Blurry silhouette of a large creature near shoreline. (Photo credit: anonymous)" />
+          <figcaption>Initial shoreline sighting (anonymous submission).</figcaption>
+        </figure>
+
+        <figure class="slide" data-index="1">
+          <img src="images/joannara-sonar.png" alt="Sonar return image labelled 'possible large organism'" />
+          <figcaption>Sonar return recorded by R/V Pelican.</figcaption>
+        </figure>
+
+        <figure class="slide" data-index="2">
+          <img src="images/joannara-delta.jpg" alt="Artist rendering of Joannara in a Nigerian estuary" />
+          <figcaption>Artist rendering — Joannara in the Niger Delta (commissioned).</figcaption>
+        </figure>
+
+        <div class="carousel-controls">
+          <button class="prev" aria-label="Previous slide">◀</button>
+          <button class="next" aria-label="Next slide">▶</button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SCIENCE AND ETHICS -->
+    <section id="science" class="science wrap" aria-labelledby="science-title">
+      <h2 id="science-title">Science, Ethics & Contact Protocol</h2>
+      <p>Leading marine biologists, folklorists, and Nigerian cultural custodians have convened digitally to form a respectful approach to Joannara. This site aggregates open documents, witness testimony, and conditionally-shared data for scientists and the public.</p>
+
+      <details class="protocol" open>
+        <summary>Contact Protocol (overview)</summary>
+        <ol>
+          <li>Do not attempt to feed, touch, or lure Joannara.</li>
+          <li>Report verified sightings to designated research teams (links to follow).</li>
+          <li>Prioritize cultural consultation with Nigerian representatives when Joannara is in or near Nigerian waters.</li>
+        </ol>
+      </details>
+    </section>
+
+    <!-- WITNESS REPORTS FORM (no backend) -->
+    <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title">Witness Reports</h2>
+      <p>If you witnessed Joannara, please use the form below to describe what you saw. This form is front-end only; if you want it to submit to a server, let me know which backend (Formspree, Netlify, your own API, etc.).</p>
+
+      <form id="witness-form" class="witness-form" action="#" method="post" novalidate>
+        <div class="form-grid">
+          <label for="wname">Your name</label>
+          <input id="wname" name="name" type="text" placeholder="Full name or initials" required />
+
+          <label for="wemail">Email (optional)</label>
+          <input id="wemail" name="email" type="email" placeholder="you@example.com" />
+
+          <label for="wdate">Date of sighting</label>
+          <input id="wdate" name="date" type="date" required />
+
+          <label for="wlocation">Location (city, country)</label>
+          <input id="wlocation" name="location" type="text" placeholder="e.g. Lagos, Nigeria" required />
+
+          <label for="wevidence">Upload evidence (links or filenames)</label>
+          <input id="wevidence" name="evidence" type="text" placeholder="URL or filename" />
+
+          <label for="wdesc">Description</label>
+          <textarea id="wdesc" name="description" rows="6" placeholder="Describe what you saw, how the creature behaved, sounds, etc." required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Submit report (demo)</button>
+          <button type="reset" class="btn ghost">Clear</button>
+        </div>
+
+        <p class="form-note">Note: This demo form does not actually send data. Hook up script.js to POST to your endpoint or use a form backend.</p>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+  </main>
+
+  <footer id="footer" class="site-footer wrap" role="contentinfo">
+    <div class="footer-col">
+      <h3>About Joannara</h3>
+      <p>Maintained by a loose collective of witnesses, artists, and researchers committed to ethical study and cultural respect.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Credits</h3>
+      <ul>
+        <li>Photos: anonymous / commissioned</li>
+        <li>Design: you (feel free to customize)</li>
+        <li>Translations: courtesy of community volunteers</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Legal</h3>
+      <p>This site is fictional and for demonstration. Any resemblance to real events is coincidental unless explicitly claimed.</p>
+    </div>
+
+  </footer>
+
+  <!-- Hook to external JS -->
+  <script src="mythic.js" defer></script>
+
+  <!-- Helpful inline templates / data that JS can consume -->
+  <script type="application/json" id="creature-data">
+  {
+    "name": "Joannara",
+    "discoveredIn": "United States",
+    "homeland": "Nigeria",
+    "firstPublicDate": "2025-11-01",
+    "personalityKeywords": ["protective","curious","ancient","river-mother"]
+  }
+  </script>
+
+</body>
+</html>
